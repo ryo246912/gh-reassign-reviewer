@@ -5,13 +5,8 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/actions-lock.yml': []
     '.github/workflows/auto-author-assign.yaml': []
-    '.github/workflows/lint-action.yaml':
-        - 'actions/checkout@v4.2.2'
-        - 'jdx/mise-action@v2.4.4'
     '.github/workflows/lint-go.yaml': []
-    '.github/workflows/lint.yaml':
-        - 'actions/checkout@v4.2.2'
-        - 'jdx/mise-action@v2.4.4'
+    '.github/workflows/lint.yaml': []
     '.github/workflows/release.yaml': []
     '.github/workflows/test.yaml':
         - 'actions/cache@v6.1.0'
@@ -40,11 +35,6 @@ dependencies:
         commit: 'sha1-181d5eefc20863364f96762470ba6f862bdef56b'
         owner_id: 9919
         repo_id: 259445878
-    'jdx/mise-action@v2.4.4':
-        ref: 'v2.4.4'
-        commit: 'sha1-c37c93293d6b742fc901e1406b8f764f6fb19dac'
-        owner_id: 216188
-        repo_id: 738284564
     'securego/gosec@v2.22.5':
         ref: 'v2.22.5'
         commit: 'sha1-d2d3ae66bd8d340b78b5142b6fe610691783c2fe'
